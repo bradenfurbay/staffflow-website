@@ -13,7 +13,7 @@ export default function Demo() {
             See StaffFlow in action
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-gray-400">
-            A short walkthrough made of real screenshots: onboarding, training, quizzes, the AI assistant and the manager screens.
+            A narrated screen recording of the app, set up for a sample restaurant.
           </p>
         </Reveal>
 
@@ -25,11 +25,10 @@ export default function Demo() {
             />
             <div className="relative overflow-hidden rounded-2xl bg-gray-950 shadow-lift ring-1 ring-white/15">
             <video
-              className="aspect-video w-full"
+              className="aspect-[1920/916] w-full"
               src="/staffflow-demo.mp4"
               poster="/demo-poster.jpg"
               controls
-              muted
               playsInline
               preload="metadata"
             >

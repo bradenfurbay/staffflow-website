@@ -1,5 +1,6 @@
 import { ArrowRight, Play } from "lucide-react";
 import Reveal from "./Reveal.jsx";
+import { SIGNUP_URL } from "../links.js";
 
 export default function CTA() {
   return (
@@ -35,9 +36,15 @@ export default function CTA() {
                 Ready to simplify onboarding at your restaurant?
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-gray-300">
-                Get a personal walkthrough and tell me how your restaurant trains new hires today.
+                Try it free for 14 days, or get a personal walkthrough first.
               </p>
               <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
+                <a
+                  href={SIGNUP_URL}
+                  className="inline-flex w-full items-center justify-center rounded-full bg-brand-600 px-8 py-3.5 text-base font-medium text-white transition-all hover:-translate-y-0.5 hover:bg-brand-500 sm:w-auto"
+                >
+                  Start Free Trial
+                </a>
                 <a
                   href="#contact"
                   className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-white px-8 py-3.5 text-base font-medium text-gray-900 shadow-lift transition-all hover:-translate-y-0.5 hover:bg-gray-100 sm:w-auto"

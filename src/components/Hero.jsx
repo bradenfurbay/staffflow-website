@@ -1,10 +1,11 @@
 import { Play, ArrowRight, CheckCircle2 } from "lucide-react";
 import Reveal from "./Reveal.jsx";
+import { SIGNUP_URL } from "../links.js";
 
 const highlights = [
   "Built for restaurants",
   "Works on phones and computers",
-  "In early access",
+  "$49 a month after a 14-day free trial",
 ];
 
 export default function Hero() {
@@ -59,10 +60,10 @@ export default function Hero() {
                 Watch Demo
               </a>
               <a
-                href="#contact"
+                href={SIGNUP_URL}
                 className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-gray-100 px-8 py-3.5 text-base font-medium text-gray-900 transition-all hover:-translate-y-0.5 hover:bg-gray-200 sm:w-auto dark:bg-white/10 dark:text-white dark:hover:bg-white/15"
               >
-                Contact Me
+                Start Free Trial
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </a>
             </div>

@@ -6,23 +6,23 @@ import SectionHeading from "./SectionHeading.jsx";
 const faqs = [
   {
     question: "Can my restaurant use StaffFlow today?",
-    answer: "StaffFlow is in early access. It is not a self-serve online service yet. Contact me to see it running and talk about setting it up.",
+    answer: "Yes. It is in early access: you can sign up online and start a 14-day free trial with no card. Contact me if you would like help setting it up.",
   },
   {
     question: "What is included to start with?",
-    answer: "Sample training covering onboarding, food safety, customer service, menu knowledge and operations, with quiz questions. It is written for a sample restaurant, so it needs to be changed to fit yours.",
+    answer: "Sample training covering onboarding, food safety, customer service, menu knowledge and operations, with quiz questions. It is sample material, so change it to fit your restaurant.",
   },
   {
     question: "Can I change the training?",
-    answer: "Managers can add, edit and delete modules and lessons. Editing quiz questions from the manager screens is not available yet.",
+    answer: "Yes. Managers can edit modules, lessons, quiz questions, job roles and policies.",
   },
   {
     question: "Do different roles get different training?",
-    answer: "Not yet. Employees choose cashier, cook, server or manager during onboarding, but everyone sees the same training modules.",
+    answer: "Not yet. New hires pick one of your job roles during onboarding, but everyone sees the same training modules.",
   },
   {
     question: "What does the AI assistant know?",
-    answer: "It is set up in advance with information about the restaurant. It does not yet learn from lessons you edit, and like any AI it can be wrong, so check anything important with a manager.",
+    answer: "Your restaurant's lessons, policies and any extra facts a manager adds, such as menu and allergen notes. Like any AI it can be wrong, so check anything important with a manager. There is a daily limit on questions.",
   },
   {
     question: "Does it handle tax forms or food handler certificates?",
@@ -30,11 +30,11 @@ const faqs = [
   },
   {
     question: "Does StaffFlow work for multiple locations?",
-    answer: "It does not separate employees or training by location yet.",
+    answer: "Each restaurant account is separate. There is no combined view across locations yet.",
   },
   {
     question: "How much does StaffFlow cost?",
-    answer: "Pricing is being finalized during early access. Contact me and we'll discuss it.",
+    answer: "$49 a month per restaurant, after a 14-day free trial. No card is needed to start the trial, and you can cancel your subscription from the app.",
   },
 ];
 

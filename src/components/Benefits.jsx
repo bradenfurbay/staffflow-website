@@ -30,7 +30,7 @@ const benefits = [
   {
     icon: Sparkles,
     title: "AI answers questions",
-    description: "Employees can ask about food safety, service, the menu and policies that the assistant was set up with.",
+    description: "Employees can ask about food safety, service, the menu and policies from your own training material.",
   },
   {
     icon: LineChart,
@@ -45,12 +45,12 @@ const benefits = [
   {
     icon: ShieldCheck,
     title: "Manager-controlled access",
-    description: "Only managers can create accounts, and they can turn off sign-in when someone leaves.",
+    description: "Only managers can create employee accounts, and they can turn off sign-in when someone leaves.",
   },
   {
     icon: UserCog,
     title: "Editable training",
-    description: "Managers can add, edit and delete training modules and lessons.",
+    description: "Managers can edit training modules, lessons and quiz questions.",
   },
 ];
 

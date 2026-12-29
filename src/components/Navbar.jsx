@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Menu, X, UtensilsCrossed } from "lucide-react";
+import { SIGNUP_URL, LOGIN_URL } from "../links.js";
 
 const links = [
   { href: "#product", label: "Product" },
@@ -51,6 +52,9 @@ export default function Navbar() {
         </div>
 
         <div className="hidden items-center gap-3 md:flex">
+          <a href={LOGIN_URL} className="text-sm font-medium text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white">
+            Sign in
+          </a>
           <a
             href="#contact"
             className="rounded-full bg-brand-600 px-5 py-1.5 text-sm font-medium text-white transition-all hover:bg-brand-500"
@@ -82,6 +86,12 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
+            <a href={LOGIN_URL} className="rounded-lg px-3 py-2.5 text-sm font-medium text-gray-700 dark:text-gray-300">
+              Sign in
+            </a>
+            <a href={SIGNUP_URL} className="rounded-full px-3 py-2.5 text-center text-sm font-medium text-brand-600 ring-1 ring-brand-500 dark:text-brand-400">
+              Start Free Trial
+            </a>
             <a
               href="#contact"
               onClick={() => setOpen(false)}

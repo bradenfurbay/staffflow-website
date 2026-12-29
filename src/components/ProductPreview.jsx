@@ -20,7 +20,7 @@ const views = [
   { id: "onboarding-tracking", label: "Onboarding Tracking", icon: Users, caption: "Who has finished, who is partway and who has not started, with CSV export." },
   { id: "quiz", label: "Quizzes", icon: ListChecks, caption: "One question at a time, with a score and explanations at the end." },
   { id: "ai-assistant", label: "AI Assistant", icon: Sparkles, caption: "Employees can ask about food safety, service, the menu and policies." },
-  { id: "edit-lessons", label: "Lesson Editor", icon: BookOpen, caption: "Managers add, edit and delete lessons." },
+  { id: "edit-lessons", label: "Lesson Editor", icon: BookOpen, caption: "Managers edit lessons and their quizzes." },
   { id: "mobile", label: "On a Phone", icon: Smartphone, caption: "The same app in a phone-sized browser.", narrow: true },
 ];
 

@@ -9,11 +9,7 @@ import Reveal from "./Reveal.jsx";
 import SectionHeading from "./SectionHeading.jsx";
 
 const features = [
-  {
-    icon: FileText,
-    title: "Quiz Editor",
-    description: "Write and edit quiz questions from the manager screens.",
-  },
+
   {
     icon: Award,
     title: "Role-Based Training Paths",

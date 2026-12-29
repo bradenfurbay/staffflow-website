@@ -109,6 +109,7 @@ export default function Contact() {
                       </label>
                       <input
                         id="name"
+                        maxLength={100}
                         name="name"
                         type="text"
                         required
@@ -122,6 +123,7 @@ export default function Contact() {
                       </label>
                       <input
                         id="restaurant"
+                        maxLength={120}
                         name="restaurant"
                         type="text"
                         required
@@ -136,6 +138,7 @@ export default function Contact() {
                     </label>
                     <input
                       id="email"
+                      maxLength={254}
                       name="email"
                       type="email"
                       required
@@ -149,6 +152,7 @@ export default function Contact() {
                     </label>
                     <textarea
                       id="message"
+                      maxLength={2000}
                       name="message"
                       rows={4}
                       required
@@ -173,6 +177,9 @@ export default function Contact() {
                       </>
                     )}
                   </button>
+                  <p className="text-center text-xs text-gray-500 dark:text-gray-400">
+                    Your message is delivered by Web3Forms and used only to reply to you.
+                  </p>
                   {status === "error" && (
                     <p className="text-center text-sm font-medium text-red-600">
                       Something went wrong sending your message. Please try

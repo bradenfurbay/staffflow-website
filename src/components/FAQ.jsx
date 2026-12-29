@@ -5,39 +5,36 @@ import SectionHeading from "./SectionHeading.jsx";
 
 const faqs = [
   {
-    question: "How long does it take to set up StaffFlow for my restaurant?",
-    answer:
-      "Most restaurants are up and running the same day. You add your training materials, documents, and quizzes once, and every new hire after that follows the same consistent flow automatically.",
+    question: "Can my restaurant use StaffFlow today?",
+    answer: "StaffFlow is in early access. It is not a self-serve online service yet. Contact me to see it running and talk about setting it up.",
   },
   {
-    question: "Do my employees need any technical skills to use it?",
-    answer:
-      "No. If your staff can use a smartphone, they can use StaffFlow. The employee experience is a simple checklist: watch, read, sign, and answer quiz questions—one step at a time.",
+    question: "What is included to start with?",
+    answer: "Sample training covering onboarding, food safety, customer service, menu knowledge and operations, with quiz questions. It is written for a sample restaurant, so it needs to be changed to fit yours.",
   },
   {
-    question: "Can I customize onboarding for different roles?",
-    answer:
-      "Yes. Servers, cooks, hosts, and managers can each have their own onboarding path with role-specific training, documents, and quizzes—so no one wastes time on material that doesn't apply to them.",
+    question: "Can I change the training?",
+    answer: "Managers can add, edit and delete modules and lessons. Editing quiz questions from the manager screens is not available yet.",
   },
   {
-    question: "What does the AI assistant actually do?",
-    answer:
-      "It answers employee questions instantly using your restaurant's own materials—menu details, policies, procedures. New hires get accurate answers without pulling a manager away during a rush.",
+    question: "Do different roles get different training?",
+    answer: "Not yet. Employees choose cashier, cook, server or manager during onboarding, but everyone sees the same training modules.",
   },
   {
-    question: "How do I know if my employees actually completed their training?",
-    answer:
-      "The manager dashboard shows every employee's progress in real time: which steps are done, quiz scores, and what's overdue. No more guessing or asking around.",
+    question: "What does the AI assistant know?",
+    answer: "It is set up in advance with information about the restaurant. It does not yet learn from lessons you edit, and like any AI it can be wrong, so check anything important with a manager.",
   },
   {
-    question: "Does StaffFlow work for restaurants with multiple locations?",
-    answer:
-      "StaffFlow is built to scale with you. Reach out through the contact form and we'll talk through your setup and what would work best for your locations.",
+    question: "Does it handle tax forms or food handler certificates?",
+    answer: "No. It does not collect tax or work eligibility forms, store certificates or send expiry reminders.",
+  },
+  {
+    question: "Does StaffFlow work for multiple locations?",
+    answer: "It does not separate employees or training by location yet.",
   },
   {
     question: "How much does StaffFlow cost?",
-    answer:
-      "Pricing is being finalized during early access. Contact me for a demo and we'll discuss a plan that fits your restaurant's size and needs.",
+    answer: "Pricing is being finalized during early access. Contact me and we'll discuss it.",
   },
 ];
 

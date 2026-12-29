@@ -13,8 +13,7 @@ export default function Demo() {
             See StaffFlow in action
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-gray-400">
-            A quick walkthrough of onboarding, training, quizzes, and the
-            manager dashboard—everything your team touches day to day.
+            A short walkthrough made of real screenshots: onboarding, training, quizzes, the AI assistant and the manager screens.
           </p>
         </Reveal>
 
@@ -30,6 +29,7 @@ export default function Demo() {
               src="/staffflow-demo.mp4"
               poster="/demo-poster.jpg"
               controls
+              muted
               playsInline
               preload="metadata"
             >

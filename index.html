@@ -7,12 +7,12 @@
     <title>StaffFlow — Employee Onboarding Made Simple for Restaurants</title>
     <meta
       name="description"
-      content="Digital onboarding, employee training, quizzes, AI assistance, compliance tracking, and manager dashboards—all in one platform built for restaurants."
+      content="Digital onboarding, training lessons, quizzes, an AI assistant and a manager dashboard, built for restaurants."
     />
     <meta property="og:title" content="StaffFlow — Employee Onboarding Made Simple for Restaurants" />
     <meta
       property="og:description"
-      content="Digital onboarding, employee training, quizzes, AI assistance, compliance tracking, and manager dashboards—all in one platform built for restaurants."
+      content="Digital onboarding, training lessons, quizzes, an AI assistant and a manager dashboard, built for restaurants."
     />
     <meta property="og:type" content="website" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -21,18 +21,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap"
       rel="stylesheet"
     />
-    <script>
-      // Apply saved/system theme before paint to avoid a light-mode flash
-      (function () {
-        var t = localStorage.getItem("theme");
-        if (
-          t === "dark" ||
-          (!t && window.matchMedia("(prefers-color-scheme: dark)").matches)
-        ) {
-          document.documentElement.classList.add("dark");
-        }
-      })();
-    </script>
+    <script src="/theme.js"></script>
   </head>
   <body>
     <div id="root"></div>

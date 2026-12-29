@@ -6,26 +6,22 @@ const steps = [
   {
     icon: UserPlus,
     title: "Add Employee",
-    description:
-      "Create a profile in seconds and assign the right role-based onboarding path—server, cook, host, and more.",
+    description: "A manager creates the account with a name, email and temporary password.",
   },
   {
     icon: ClipboardCheck,
-    title: "Employee Completes Onboarding",
-    description:
-      "New hires work through digital paperwork, welcome materials, and role-specific steps at their own pace.",
+    title: "Employee Onboards",
+    description: "The new hire fills in their details, picks a role and acknowledges the policies.",
   },
   {
     icon: GraduationCap,
-    title: "Complete Training & Quizzes",
-    description:
-      "Interactive lessons and quizzes confirm every employee actually understands the material before day one on the floor.",
+    title: "Lessons and Quizzes",
+    description: "They work through the training modules and take the quiz after each lesson.",
   },
   {
     icon: BarChart3,
     title: "Manager Tracks Progress",
-    description:
-      "Watch completion, quiz scores, and compliance status from one dashboard—no check-ins or spreadsheets required.",
+    description: "Onboarding status, completed lessons and quiz averages show on the manager screens.",
   },
 ];
 
@@ -35,8 +31,8 @@ export default function HowItWorks() {
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <SectionHeading
           eyebrow="How It Works"
-          title="Up and running in four simple steps"
-          subtitle="No IT department needed. Add your first employee today and let StaffFlow handle the rest."
+          title="Four simple steps"
+          subtitle="From a new account to a trained employee you can check on."
         />
 
         <div className="relative mt-16">

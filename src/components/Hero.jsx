@@ -3,8 +3,8 @@ import Reveal from "./Reveal.jsx";
 
 const highlights = [
   "Built for restaurants",
-  "Set up in minutes",
-  "No training required",
+  "Works on phones and computers",
+  "In early access",
 ];
 
 export default function Hero() {
@@ -45,9 +45,7 @@ export default function Hero() {
 
           <Reveal delay={200}>
             <p className="mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-gray-600 sm:text-xl dark:text-gray-400">
-              Digital onboarding, employee training, quizzes, AI assistance,
-              compliance tracking, and manager dashboards—all in one platform
-              built for restaurants.
+              Digital onboarding, training lessons, quizzes, an AI assistant and a manager dashboard, in one app built for restaurants.
             </p>
           </Reveal>
 

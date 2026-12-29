@@ -14,51 +14,43 @@ import SectionHeading from "./SectionHeading.jsx";
 const benefits = [
   {
     icon: Clock,
-    title: "Save hours every week",
-    description:
-      "Stop repeating the same onboarding walkthrough for every new hire. StaffFlow handles it so managers can run the floor.",
+    title: "Explain it once",
+    description: "Put your training into lessons that every new hire can read, instead of repeating the same walkthrough.",
   },
   {
     icon: FolderKanban,
     title: "Organized onboarding",
-    description:
-      "Every step, document, and training lives in one structured flow—no more binders, sticky notes, or lost checklists.",
+    description: "New hires enter their details, an emergency contact, their role and start date in one guided flow.",
   },
   {
     icon: FileSignature,
-    title: "Digital paperwork",
-    description:
-      "Handbooks, agreements, and forms are signed and stored digitally. No printing, scanning, or chasing signatures.",
+    title: "Policy acknowledgment",
+    description: "Employees confirm they have read your policies, and the app records the date and time.",
   },
   {
     icon: Sparkles,
     title: "AI answers questions",
-    description:
-      "New employees get instant answers about menus, policies, and procedures—without pulling a manager off the line.",
+    description: "Employees can ask about food safety, service, the menu and policies that the assistant was set up with.",
   },
   {
     icon: LineChart,
-    title: "Track employee progress",
-    description:
-      "See exactly where every new hire is in training, what they've completed, and where they're stuck.",
+    title: "Track progress",
+    description: "See which lessons each employee has completed and their average quiz score.",
   },
   {
     icon: LayoutDashboard,
     title: "Manager dashboard",
-    description:
-      "A single, clean overview of your whole team's onboarding, training, and quiz results—updated in real time.",
+    description: "See your team's training in one place and export onboarding status to a spreadsheet.",
   },
   {
     icon: ShieldCheck,
-    title: "Compliance tracking",
-    description:
-      "Keep food safety certifications and required trainings current, with clear visibility into what's expiring.",
+    title: "Manager-controlled access",
+    description: "Only managers can create accounts, and they can turn off sign-in when someone leaves.",
   },
   {
     icon: UserCog,
-    title: "Role-based onboarding",
-    description:
-      "Servers, cooks, and hosts each get a tailored path—so everyone learns exactly what their role requires.",
+    title: "Editable training",
+    description: "Managers can add, edit and delete training modules and lessons.",
   },
 ];
 
@@ -69,7 +61,7 @@ export default function Benefits() {
         <SectionHeading
           eyebrow="Benefits"
           title="Built to give restaurant managers their time back"
-          subtitle="StaffFlow replaces scattered paperwork and repeated verbal training with one simple, consistent system."
+          subtitle="StaffFlow replaces repeated verbal walkthroughs with one simple, consistent system."
         />
 
         <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">

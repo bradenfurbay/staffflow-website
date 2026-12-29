@@ -35,8 +35,7 @@ export default function CTA() {
                 Ready to simplify onboarding at your restaurant?
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-gray-300">
-                Get a personal walkthrough and see how much time StaffFlow can
-                save your managers every single week.
+                Get a personal walkthrough and tell me how your restaurant trains new hires today.
               </p>
               <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
                 <a

@@ -26,13 +26,15 @@ npm run preview   # preview the production build locally
 2. Go to [vercel.com/new](https://vercel.com/new) and import the repository.
 3. Vercel auto-detects Vite — click **Deploy**. Done.
 
-## Adding your demo video
+## Screenshots and demo video
 
-Open `src/components/Demo.jsx` and replace the placeholder `<div>` with the
-commented-out `<iframe>` snippet, using your YouTube/Vimeo embed URL.
+`public/screenshots/` holds real screenshots of the app with demo data. Retake them when the app changes,
+and only describe features the app actually has.
 
-## Wiring up the contact form
+## Contact form
 
-The form in `src/components/Contact.jsx` currently shows a success state
-without sending anything. Connect it to [Formspree](https://formspree.io),
-[Web3Forms](https://web3forms.com), or your own API in `handleSubmit`.
+The form posts to [Web3Forms](https://web3forms.com). Its access key is meant to be public.
+
+## Security headers
+
+`vercel.json` sets them for the hosted site and `npm run preview` uses the same ones.

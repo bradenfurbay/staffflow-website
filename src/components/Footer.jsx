@@ -11,7 +11,7 @@ const companyLinks = [
   { href: "#about", label: "About" },
   { href: "#contact", label: "Contact" },
   { href: "#demo", label: "Demo" },
-  { href: "#", label: "Privacy Policy" },
+  
 ];
 
 export default function Footer() {
@@ -29,7 +29,7 @@ export default function Footer() {
               </span>
             </a>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-gray-600 dark:text-gray-400">
-              Digital onboarding, training, quizzes, AI assistance, and manager
+              Onboarding, training, quizzes, an AI assistant and manager
               dashboards—built specifically for restaurant teams.
             </p>
           </div>
